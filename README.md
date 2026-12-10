@@ -1,7 +1,7 @@
-# 智能体商城 · AgentMall
+# AgentMall · 智能体商城
 
 <p align="center">
-  <img src="assets/logo.png" width="120" alt="智能体商城 Logo" />
+  <img src="assets/logo-brand.jpg" width="420" alt="AgentMall Logo" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner-hero.jpg" width="100%" alt="智能体商城横幅" />
+  <img src="assets/banner-hero.jpg" width="100%" alt="AgentMall 品牌横幅" />
 </p>
 
 > 本仓库仅作**宣传预热与产品介绍**，不含 App / 后台源码，也不含任何账号、密钥或配置。
@@ -23,7 +23,7 @@
 
 ### 智能体大脑（首页）
 
-很多智能体连成一颗会动的脑：亮的在干活，暗的在等，红的是出了问题。点一下能看见它正在处理的对话。
+很多智能体连成一颗会动的脑：亮的在干活，暗的是在等，红的是出了问题。点一下能看见它正在处理的对话。
 
 <p align="center">
   <img src="assets/shot-pc-brain.jpg" width="100%" alt="智能体大脑首页" />
@@ -80,14 +80,14 @@
 
 ---
 
-## 宣传海报（可转发）
+## 品牌标识
 
 <p align="center">
-  <img src="assets/poster-guangxi.jpg" width="360" alt="广西智能体商城海报" />
+  <img src="assets/logo.png" width="180" alt="AgentMall Icon" />
 </p>
 
-朋友圈 / 社群转发可用：[`assets/poster-guangxi.jpg`](assets/poster-guangxi.jpg)  
-横幅 / 封面可用：[`assets/banner-hero.jpg`](assets/banner-hero.jpg) · [`assets/og-share.jpg`](assets/og-share.jpg)
+完整品牌图：[`assets/logo-brand.jpg`](assets/logo-brand.jpg)  
+图标：[`assets/logo.png`](assets/logo.png)
 
 更完整的文字介绍见：[docs/产品介绍.md](docs/产品介绍.md)
 
@@ -110,12 +110,12 @@
 | 包含 | 不包含 |
 | --- | --- |
 | 产品介绍文案 | App、H5、后台等源代码 |
-| Logo、海报、场景宣传图 | 账号、密钥、商户号、配置文件 |
+| Logo、海报、场景宣传图、产品实拍 | 账号、密钥、商户号、配置文件 |
 | 静态展示页 | 可运行服务、接口文档细节 |
 
 ---
 
 <p align="center">
   <img src="assets/logo-260.png" width="72" alt="" /><br/>
-  <sub>AgentMall · 广西 · 预热展示</sub>
+  <sub>AgentMall · AI COMMERCE · 广西 · 预热展示</sub>
 </p>
